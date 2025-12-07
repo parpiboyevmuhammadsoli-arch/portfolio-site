@@ -1,0 +1,844 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    overflow-x: hidden;
+    /* over-flow-x: hidden; width dagi skrolni yoqotadi */
+}
+
+.h-22 {
+    position: relative;
+    left: 40px;
+}
+.head-ul {
+    display: flex;
+    /* float: right; */
+    list-style: none;
+    gap: 20px;
+    margin-top: -15px;
+    margin-left: 1100px;  
+}
+.image {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1380px;
+    margin-top: -15px;
+}
+.h-1 {
+    position: relative;
+    color: #FF8A56;
+    font-size: 72px;
+    left: 113px;
+}
+.h-2 {
+    position: relative;
+    color: #000000;
+    font-size: 73px;
+    left: 113px;
+}
+.p-lorem {
+    position: relative;
+    left: 113px;
+    color: #666666;
+}
+.image-24 {
+    position: relative;
+    left: 1000px;
+    margin-top: -400px;
+    margin-right: 112px;
+}
+.button-btn {
+    position: relative;
+    background-color: #000000;
+    color: white;
+    width: 150px;
+    height: 58px;
+    margin-top: -100px;
+    transform: translateY(-110px);
+    right: 510px;
+}
+.p-one {
+    position: relative;
+    color: #000000;
+    margin-top: -100px;
+    margin-left: 310px;
+    top: -45px;
+}
+.image-25 {
+    position: relative;
+    left: 430px;
+    top: -60px;
+}
+.p-two {
+    position: relative;
+    font-size: 18px;
+    text-align: center; 
+}
+.image-frame-ten {
+    display: block;
+    margin: 0 auto;
+    width: 800px;
+    height: 32px;   
+    position: relative;
+    justify-content: center;
+}
+.h2-services {
+    font-size: 22px;
+    color: #FF5E69;
+    text-align: center;
+}
+.h1-one {
+    color: #000000;
+    font-size: 54px;
+    text-align: center;
+}
+.image-img {
+    position: relative;
+    left: 171px;
+}
+.h-3 {
+    position: relative;
+    font-size: 24px;
+    left: 171px;   
+}
+.p-vs-code {
+    position: relative;
+    left: 171px;
+    color: #666666;
+}
+.h3-you {
+    position: relative;
+    left: 188px;
+    font-size: 16px;
+}
+.img-rectangle-3 {
+    position: relative;
+    left: 171px;
+    top: -20px;
+}
+.h-6 {
+    position: relative;
+    left: 188px;
+    font-size: 16px;
+}
+.rectangle-4 {
+    position: relative;
+    left: 171px;
+    top: -20px;
+    width: 7px;
+    height: 7px;
+}
+.h-5 {
+    position: relative;
+    left: 188px;
+    font-size: 16px;
+}
+.img-five {
+    position: relative;
+    width: 7px;
+    height: 7px;
+    left: 171px;
+    top: -20px ;
+}
+.img-twenty-seven {
+    position: relative;
+    left: 567px;
+    top: -315px;
+    width: 70px;
+    height: 70px;
+}
+.h2-fluent {
+    position: relative;
+    left: 567px;
+    top: -305px;
+}
+.p-every {
+    position: relative;
+    font-size: 16px;
+    color: #666666;
+    left: 567px;
+    top: -290px;
+}
+.h2-sketch {
+    position: relative;
+    left: 584px;
+    font-size: 16px;
+    top: -264px;
+}
+.rectangle-six {
+    position: relative;
+    left: 567px;
+    width: 7px;
+    height: 7px;
+    top: -285px;
+}
+.h-3-webflow {
+    position: relative;
+    font-size: 16px;
+    left: 584px;
+    top: -260px;
+}
+.img-rectangle-seven {
+    position: relative;
+    left: 567px;
+    width: 7px;
+    height: 7px;
+    top: -280px;
+}
+.h-four {
+    position: relative;
+    font-size: 16px;
+    left: 584px;
+    top: -260px;
+}
+.img-rectangle-eight {
+    position: relative;
+    width: 7px;
+    height: 7px;
+    left: 567px;
+    top: -280px;
+}
+.image-twenty-eight {
+    position: relative;
+    left: 963px;
+    width: 70px;
+    height: 70px;
+    top: -579px;
+}
+.h-2-what {
+    position: relative;
+    left: 963px;
+    top: -570px;
+}
+.p-more {
+    position: relative;
+    left: 963px;
+    top: -555px;
+    color: #666666;
+}
+.h5-clean {
+    position: relative;
+    left: 980px;
+    font-size: 16px;
+    top: -530px;
+}
+.rectangle-nine {
+    position: relative;
+    width: 7px;
+    height: 7px;
+    left: 963px;
+    top: -550px;
+}
+.h-6-user {
+    position: relative;
+    left: 980px;
+    font-size: 16px;
+    top: -530px;
+}
+.rectangle-ten {
+    position: relative;
+    width: 7px;
+    height: 7px;
+    left: 963px;
+    top: -550px;
+}
+.h-1-and {
+    position: relative;
+    left: 980px;
+    font-size: 16px;
+    top: -520px;
+}
+.rectangle-eleven {
+    position: relative;
+    left: 963px;
+    top: -540px;
+    width: 7px;
+    height: 7px;
+}
+.h-2-pro {
+    position: relative;
+    color: #B16CEA;
+    font-size: 22px;
+    left: 113px;
+    top: -300px;
+}
+.h-3-result {
+    position: relative;
+    left: 113px;
+    font-size: 54px;
+    top: -290px;
+}
+.h-4-proof {
+    position: relative;
+    left: 113px;
+    top: -290px;
+    font-size: 54px;
+}
+.btn-projects {
+    position: relative;
+    width: 201px;
+    height: 58px;
+    background-color: #000000;
+    color: white;
+    left: 1127px;
+    top: -400px;
+}
+.image-twenty-nine {
+    position: relative;
+    width: 486px;
+    height: 305px;
+    left: 113px;
+    top: -300px;
+}
+.branding {
+    position: relative;
+    font-size: 14px;
+    color: #3C46FF;
+    left: 145px;
+    top: -280px;
+}
+.h-6-rebrand {
+    position: relative;
+    font-size: 24px;
+    left: 145px;
+    top: -270px;
+}
+.p-code {
+    position: relative;
+    font-size: 18px;
+    left: 145px;
+    top: -250px;
+}
+.vector-two-png {
+    position: relative;
+    width: 14px;
+    height: 14px;
+    left: 255px;
+    top: -265px;
+}
+.image-thirty {
+    position: relative;
+    width: 486px;
+    height: 305px;
+    top: -690px;
+    left: 623px;
+}
+.h-1-design {
+    position: relative;
+    color: #3C46FF;
+    font-size: 14px;
+    left: 655px;
+    top: -670px;
+}
+.h-2-data {
+    position: relative;
+    font-size: 24px;
+    left: 655px;
+    top: -660px;
+}
+.p-ball {
+    position: relative;
+    font-size: 18px;
+    left: 655px;
+    top: -640px;
+}
+.image-thirty-one {
+    position: relative;
+    width: 15px;
+    height: 15px;
+    left: 772px;
+    top: -655px;
+}
+.image-thirty-two {
+    position: relative;
+    width: 360px;
+    height: 305px;
+    left: 1133px;
+    top: -1085px;
+}
+.h-3-web {
+    position: relative;
+    left: 1165px;
+    font-size: 14px;
+    top: -1060px;
+    color: #3C46FF;
+}
+.h-4-maiz {
+    position: relative;
+    font-size: 24px;
+    left: 1165px;
+    top: -1050px;
+}
+.p-vector {
+    position: relative;
+    font-size: 18px;
+    left: 1165px;
+    top: -1030px;
+}
+.img-vector-three {
+    position: relative;
+    width: 14px;
+    height: 14px;
+    left: 1282px;
+    top: -1046px;
+}
+.div-blogs {
+    position: relative;
+    left: 50px;
+    top: -1030px;
+    background-color: #000000;
+    width: 1440px;
+    height: 1637px;
+}
+.h-5-blogs {
+    position: relative;
+    color: #FFA84B;
+    left: 113px;
+    font-size: 22px;
+    top: 60px;
+}
+.h-6-latest {
+    position: relative;
+    font-size: 54px;
+    color: white;
+    left: 113px;
+    top: 100px;
+}
+.h-1-view {
+    position: relative;
+    color: white;
+    font-size: 18px;
+    left: 113px;
+    top: 150px;
+}
+.img-thirty-three {
+    position: relative;
+    left: 195px;
+    width: 14px;
+    height: 13px;
+    top: 90px;
+}
+.img-twenty-four {
+    position: relative;
+    left: 1213px;
+    top: -100px;
+}
+.img-twenty-five {
+    position: relative;
+    left: 1220px;
+    top: -100px;
+}
+.p-april {
+    position: relative;
+    font-size: 15px;
+    left: 635px;
+    top: -2550px;
+    color: #FFFFFFB2;
+}
+.p-six {
+    position: relative;
+    color: black;
+    top: -2570px;
+    left: 744px;
+    color: #FFFFFFB2;
+}
+.h-2-for {
+    position: relative;
+    color: #FFFFFF;
+    top: -2550px;
+    left: 635px;
+    font-size: 28px;   
+}
+.zero {
+    position: relative;
+    color: #FFFFFF;
+    font-size: 18px;
+    left: 635px;
+    top: -2520px;
+}
+.image-thirty-four {
+    position: relative;
+    left: 787px;
+    top: -2535px;
+}
+.rectangle-thirteen {
+    position: relative;
+    left: 620px;
+    top: -2500px;
+}
+.p-tab {
+    position: relative;
+    color: #FFFFFFB2;
+    left: 635px;
+    top: -2470px;
+
+}
+.p-mins {
+    position: relative;
+    color: #FFFFFFB2;
+    left: 744px;
+    top: -2488px;
+}
+.h-2-build {
+    position: relative;
+    color: #FFFFFF;
+    left: 635px;
+    top: -2450px;
+}
+.one {
+    position: relative;
+    color: #FFFFFF;
+    left: 635px;
+    top: -2400px;
+}
+.image-four {
+    position: relative;
+    left: 787px;
+    top: -2415px;
+}
+.rectangle-teen {
+    position: relative;
+    left: 620px;
+    top: -2360px;
+}
+.p_april{
+    position: relative;
+    color: #FFFFFFB2;
+    left: 635px;
+    top: -2300px;
+}
+.p_5_mins {
+    position: relative;
+    left: 744px;
+    font-size: 15px;
+    color: #FFFFFFB2;
+    top: -2318px;
+}
+.h_3_top {
+    position: relative;
+    color: #FFFFFF;
+    font-size: 28px;
+    left: 635px;
+    top: -2270px;
+}
+.p_article {
+    position: relative;
+    color: #FFFFFF;
+    font-size: 18px;
+    width: 133px;
+    height: 18px;
+    left: 635px;
+    top: -2230px;
+}
+.img-four {
+    position: relative;
+    left: 787px;
+    top: -2245px;
+}
+.img_rectangle_fourteen {
+    position: relative;
+    left: 620px;
+    top: -2180px;
+}
+.p_pen {
+    position: relative;
+    color: #FFFFFFB2;
+    left: 635px;
+    top: -2100px;
+}
+.p_seven_mins {
+    position: relative;
+    color: #FFFFFFB2;
+    left: 744px;
+    top: -2118px;
+}
+.h_four_logo {
+    position: relative;
+    color: #FFFFFF;
+    left: 635px;
+    font-size: 28px;
+    top: -2070px;
+}
+.p_class {
+    position: relative;
+    color: #FFFFFF;
+    font-size: 18px;
+    left: 635px;
+    top: -2020px;
+}
+.image_thirty-five {
+    position: relative;
+    left: 787px;
+    top: -2035px;
+}
+.image_fifteen {
+    position: relative;
+    left: 610px;
+    top: -1970px;
+}
+.p_notebook {
+    position: relative; 
+    color: #FFFFFFB2;
+    left: 635px;
+    top: -1880px;
+    font-size: 16px;
+}
+.seven-p {
+    position: relative;
+    left: 744px;
+    color: #FFFFFFB2;
+    font-size: 16px;
+    top: -1900px;
+}
+.p-twenty-two {
+    position: relative;
+    font-size: 28px;
+    left: 635px;
+    top: -1840px;
+    color: #FFFFFF;
+}
+.p-one-hundred {
+    position: relative;
+    font-size: 18px;
+    left: 635px;
+    top: -1780px;
+    color: #FFFFFF;
+}
+.image_thrity-six {
+    position: relative;
+    left: 787px;
+    top: -1798px;
+}
+.image_rectangle {
+    position: relative;
+    left: 615px;
+    top: -1700px;
+}
+.div_html {
+    position: relative;
+}
+.h-1-edit {
+    position: absolute;
+    color: #FF5E69;
+    font-size: 22px;
+    left: 113px;
+    top: -1500px;
+}
+.h-2-me {
+    position: relative;
+    font-size: 54px;
+    color: #000000;
+    left: 113px;
+    top: -1450px;
+    letter-spacing: 1px;
+}
+.p-over {
+    position: relative;
+    font-size: 22px;
+    width: 625px;
+    height: 120px;
+    color: #666666;
+    left: 790px;
+    bottom: 1540px;
+}       
+.div-head {
+    position: relative;
+}
+
+.image-thirty-seven {
+    position: relative;
+    width: 328px;
+    height: 626px;
+    left: 113px;
+    bottom: 1430px;
+}
+.image-thirty-eight {
+    position: relative;
+    left: 130px;
+    bottom: 1430px;
+}
+.image-thirty-nine {
+    position: relative;
+    left: 150px;
+    width: 338px;
+    height: 305px;
+    bottom: 1750px;
+}
+.image-forty {
+    position: relative;
+    width: 338px;
+    height: 305px;
+    left: 1000px;
+    bottom: 1740px;
+}
+.div_edu_head {
+    position: relative;
+}
+
+.h-3-education {
+    position: absolute;
+    width: 210px;
+    height: 36px;
+    font-size: 36px;
+    left: 113px;
+    bottom: 1600px;
+}
+.div_css {
+    position: relative;
+}
+.h-4-university{
+    position: absolute;
+    font-size: 30px;
+    left: 113px;
+    bottom: 1450px;
+}
+.p-human {
+    position: relative;
+    font-size: 16px;
+    color: #00000099;
+    left: 113px;
+    bottom: 1375px;
+}
+.two-thousand-thirteen {
+    position: relative;
+    font-size: 16px;
+    color: #00000099;
+    width: 97px;
+    height: 21px;
+    left: 530px;
+    bottom: 1390px;
+}
+.img-forty-one {
+    position: relative;
+    width: 25px;
+    height: 25px;
+    left: 660px;
+    bottom: 1450px;
+}
+.div-hed {
+    position: relative;
+}
+.frame-twenty-six {
+    position: relative;
+    width: 583px;
+    height: 1px;
+    left: 80px;
+    bottom: 1330px;
+}
+.h-6-school {
+    position: relative;
+    width: 223px;
+    height: 27px;
+    font-size: 24px;
+    left: 113px;
+    bottom: 1300px;
+} 
+.p-ux {
+    position: relative;
+    color: #00000099;
+    font-size: 16px;
+    width: 179px;
+    height: 21px;
+    left: 113px;
+    bottom: 1300px;
+}
+.h-1_train {
+    position: relative;
+    color: #00000099;
+    left: 537px;
+    top: -1320px;
+    font-size: 16px;
+}
+.img-forty-two {
+    position: relative;
+    width: 25px;
+    height: 25px;
+    left: 671px;
+    bottom: 1370px;
+}
+.frame-twenty-seven {
+    position: relative;
+    width: 583px;
+    height: 1px;
+    left: 80px;
+    bottom: 1285px;
+}
+.div_class {
+    position: relative;
+}
+.h-2-sta-te {
+    position: absolute;
+    width: 290px;
+    height: 27px;
+    font-size: 24px;
+    left: 113px;
+    bottom: 1230px;
+}
+.p-in {
+    position: absolute;
+    font-size: 16px;
+    left: 113px;
+    color: #00000099;
+    bottom: 1210px;
+}
+.vector-h-3 {
+    position: absolute;
+    left: 534px;
+    font-size: 16px;
+    color: #00000099;
+    bottom: 1210px;
+}
+.img_forty_two {
+    position: absolute;
+    left: 671px;
+    width: 25px;
+    height: 25px;
+    bottom: 1248px;
+}
+.frame_twenty_eight {
+    position: absolute;
+    left: 113px;
+    width: 583px;
+    height: 1px;
+    bottom: 1140px;
+}
+.work-h {
+    position: relative;
+    left: 744px;
+    font-size: 36px;
+    bottom: 1820px;
+}
+.img-forty-three {
+    position: relative;
+    left: 744px;
+    bottom: 1650px;
+}
+.space {
+    position: relative;
+    font-size: 24px;
+    left: 814px;
+    bottom: 1670px;
+}
+.senior {
+    position: relative;
+    font-size: 16px;
+    color: #00000099;
+    left: 700px;
+    bottom: 1650px;
+}
+.current {
+    position: relative;
+    font-size: 16px;
+    left: 800px;
+    bottom: 1650px;
+    color: #00000099;
+}
+.forty_four {
+    position: relative;
+    left: 900px;
+    bottom: 1670px;
+}
